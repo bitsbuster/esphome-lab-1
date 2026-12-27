@@ -1,0 +1,8 @@
+# Secrets
+secrets.yaml
+.env
+
+# ESPHome build output
+.esphome/
+
+.DS_Store
